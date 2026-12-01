@@ -5,6 +5,8 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=2800&pause=800&color=0F766E&center=true&vCenter=true&multiline=true&width=800&height=100&lines=Full-Stack+Developer+%7C+MERN+%26+React+Native;Ingeniero+en+Software+%E2%80%94+UPTap" alt="Typing SVG" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Aleeidk-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aleeidk)
+[![Instagram](https://img.shields.io/badge/Instagram-ken__lex.k-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ken_lex.k/)
+[![Portafolio](https://img.shields.io/badge/Portafolio-aleeidk.github.io-0F766E?style=for-the-badge&logoColor=white)](https://aleeidk.github.io/)
 
 </div>
 
